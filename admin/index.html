@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin - Portfolio</title>
+  <!-- Supabase config (uses same values inserted into root script.js) -->
+  <meta name="supabase-url" content="https://zdadnszpdnirkebtiwoq.supabase.co">
+  <meta name="supabase-anon-key" content="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpkYWRuc3pwZG5pcmtlYnRpd29xIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTk1ODIxMzQsImV4cCI6MjA3NTE1ODEzNH0.-zTpVgRHLHxMDCFA6x1sSQGLvtkvG6SgZSnHSAYIZE8">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="admin-root">
+    <header>
+      <h1>Admin Panel</h1>
+      <div id="auth-area">
+        <form id="loginForm" class="card">
+          <h2>Giriş</h2>
+          <label>Email <input type="email" id="email" required></label>
+          <label>Parola <input type="password" id="password" required></label>
+          <div class="row">
+            <button id="signInBtn" type="submit" class="btn">Giriş</button>
+            <button id="signOutBtn" type="button" class="btn ghost" style="display:none">Çıkış</button>
+          </div>
+          <p class="muted small">Not: Bu arayüz Supabase Auth kullanır. Eğer kullanıcı yoksa Supabase Studio'dan ekleyin.</p>
+        </form>
+      </div>
+    </header>
+
+    <section id="adminArea" class="hidden">
+      <div class="topbar">
+        <h2>Projeler</h2>
+        <button id="btnNew" class="btn">Yeni Proje</button>
+      </div>
+
+      <div id="projectList" class="grid"></div>
+
+      <form id="projectForm" class="card hidden">
+        <h3 id="formTitle">Yeni Proje</h3>
+        <label>Başlık <input id="p_title" required></label>
+        <label>Teknolojiler (virgülle) <input id="p_tech"></label>
+        <label>Açıklama <textarea id="p_desc"></textarea></label>
+        <label>Thumb URL <input id="p_thumb"></label>
+        <label>Images (CSV URL'ler) <input id="p_images"></label>
+        <label>Demo URL <input id="p_demo"></label>
+        <label>Repo URL <input id="p_repo"></label>
+        <div class="row">
+          <button id="saveBtn" class="btn">Kaydet</button>
+          <button id="cancelBtn" type="button" class="btn ghost">İptal</button>
+        </div>
+      </form>
+
+    </section>
+
+    <footer class="muted small">Frontend-only admin demo — production için RLS ve güvenlik kurallarını uygulayın.</footer>
+  </main>
+
+  <script type="module" src="./admin.js"></script>
+</body>
+</html>

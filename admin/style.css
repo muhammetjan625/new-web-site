@@ -1,0 +1,17 @@
+:root{--bg:#0f1720;--card:#0b1220;--muted:#9aa4b2;--accent:#6ee7b7}
+body{font-family:Inter,Segoe UI,Arial;background:var(--bg);color:#e6eef6;margin:0;padding:24px}
+.admin-root{max-width:980px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:10px;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.item{padding:12px}
+.row{display:flex;gap:8px;align-items:center}
+.muted{color:var(--muted)}
+.hidden{display:none}
+.topbar{display:flex;justify-content:space-between;align-items:center}
+label{display:block;margin:8px 0}
+input,textarea{width:100%;padding:8px;border-radius:6px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+.btn{background:var(--accent);border:none;padding:8px 12px;border-radius:6px;color:#062018;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.actions{justify-content:flex-end}
+.admin-root footer{margin-top:16px;color:var(--muted)}
